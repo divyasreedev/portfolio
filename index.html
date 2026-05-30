@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en" class="lenis js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divyasree Dev — Data Science × Cognitive Neuroscience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page cursor-light">
+
+<!-- custom cursor -->
+<div class="cursor-ring" aria-hidden="true"><span class="c-label"></span></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav on-dark" id="nav">
+  <a href="#top" class="brand">
+    <span class="b-star">✦</span> Divyasree Dev
+  </a>
+  <div class="nav-links" id="nav-links">
+    <button class="nav-close" id="nav-close" aria-label="Close menu">✕ close</button>
+    <a href="#research">Research</a>
+    <a href="#work">Work</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact" class="btn solid">Let's talk <span>↗</span></a>
+  </div>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-grain"></div>
+  <div class="hero-inner">
+
+    <div class="hero-top">
+      <!-- left -->
+      <div class="hero-left">
+        <div class="eyebrow reveal" style="color:var(--lavender)">Data Science × Cognitive Neuroscience</div>
+        <h1 class="hero-name reveal d1">Divyasree<br>Dev.</h1>
+        <p class="hero-role reveal d2">A data scientist bridging computation and cognitive neuroscience — based in Shillong, India.</p>
+        <div class="hero-socials reveal d3">
+          <a class="soc" href="mailto:divyasree1947dev@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+          </a>
+          <a class="soc" href="#" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM.5 8h4v12h-4zM8 8h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4 0 4.75 2.6 4.75 6V20h-4v-5.3c0-1.26-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V20H8z"></path></svg>
+          </a>
+          <a class="soc" href="#" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.34 1.12 2.91.86.09-.66.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"></path></svg>
+          </a>
+          <a class="link-arrow" href="#about" style="margin-left:6px">My story <span class="a">→</span></a>
+        </div>
+      </div>
+
+      <!-- right: portrait -->
+      <div class="hero-portrait reveal d2">
+        <div class="portrait-frame">
+          <!-- Replace with: <img src="your-photo.jpg" alt="Divyasree Dev"> -->
+          <div class="ph dark" style="height:100%"><span class="ph-lbl">Your portrait</span></div>
+        </div>
+        <div class="badge">
+          <svg class="ring" viewBox="0 0 116 116" aria-hidden="true">
+            <defs><path id="cpath" d="M58,58 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"></path></defs>
+            <text><textPath href="#cpath" startOffset="0%">OPEN TO RESEARCH ✦ DATA SCIENCE ✦ </textPath></text>
+          </svg>
+          <div class="core">✦</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-bottom">
+      <div class="hero-stats reveal">
+        <div class="stat"><div class="num" data-count="9.63" data-dec="2">9.63</div><div class="lbl">B.Tech CGPA · NIT Meghalaya</div></div>
+        <div class="stat"><div class="num b" data-count="4">4</div><div class="lbl">★ CodeChef · Rating 1816</div></div>
+        <div class="stat"><div class="num" data-count="15" data-suffix="+">15+</div><div class="lbl">Awards &amp; scholarships</div></div>
+      </div>
+      <div class="hero-cards reveal d1">
+        <div class="hcard"><div class="ic">📊</div><div><h4>Data<br>Science.</h4><span>ML · analytics</span></div></div>
+        <div class="hcard"><div class="ic">🧠</div><div><h4>Cognitive<br>Neuro.</h4><span>pain · mind–body</span></div></div>
+        <div class="hcard"><div class="ic">💻</div><div><h4>Software<br>Eng.</h4><span>ex–Morgan Stanley</span></div></div>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>NOCICEPTION <i class="sep">✦</i> NOCIPLASTIC PAIN <i class="sep">✦</i> MIND–BODY <i class="sep">✦</i> DATA SCIENCE <i class="sep">✦</i> CHRONIC ILLNESS <i class="sep">✦</i> PSYCHONEUROIMMUNOLOGY <i class="sep">✦</i> </span>
+    <span>NOCICEPTION <i class="sep">✦</i> NOCIPLASTIC PAIN <i class="sep">✦</i> MIND–BODY <i class="sep">✦</i> DATA SCIENCE <i class="sep">✦</i> CHRONIC ILLNESS <i class="sep">✦</i> PSYCHONEUROIMMUNOLOGY <i class="sep">✦</i> </span>
+  </div>
+</div>
+
+<!-- ============ RESEARCH ============ -->
+<section class="sec research" id="research">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Research interests</div>
+        <h2 class="sec-title reveal d1">The science of<br><em>pain</em> &amp; the body.</h2>
+      </div>
+      <div class="sec-num reveal">01 / Why I'm pivoting</div>
+    </div>
+
+    <p class="research-lede reveal">
+      I'm moving from engineering toward the neuroscience of pain — studying how the
+      mind and body stay in conversation when illness becomes chronic.
+    </p>
+
+    <div class="pillars">
+      <article class="pillar a reveal d1">
+        <span class="big-glyph">⊛</span>
+        <span class="tag">Pillar 01</span>
+        <h3>Nociception &amp; <em>nociplastic</em> pain</h3>
+        <p>How the nervous system detects, encodes and amplifies pain — and why pain can persist long after the tissue has healed. I'm drawn to central sensitization and nociplastic mechanisms, where the pain system itself, not ongoing injury, sustains suffering.</p>
+        <div class="terms">
+          <span>Nociception</span><span>Central sensitization</span><span>Nociplastic pain</span><span>Pain neuroimaging</span>
+        </div>
+      </article>
+
+      <article class="pillar b reveal d2">
+        <span class="big-glyph">∿</span>
+        <span class="tag">Pillar 02</span>
+        <h3>The <em>mind–body</em> axis in chronic illness</h3>
+        <p>The psychophysiological and psychoneuroimmunological pathways that link stress, affect and cognition to the body — and shape conditions like chronic pain, fibromyalgia and autoimmune disease. I want to build data-driven models that make these mechanisms legible.</p>
+        <div class="terms">
+          <span>Psychoneuroimmunology</span><span>Psychophysiology</span><span>Biopsychosocial model</span><span>Interoception</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT / APPROACH ============ -->
+<section class="sec approach" id="about">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:36px">
+      <div class="eyebrow reveal">My story</div>
+      <div class="sec-num reveal">02 / The bridge</div>
+    </div>
+    <div class="approach-grid">
+      <div>
+        <p class="approach-quote reveal">
+          I spent years building low-latency systems at Morgan Stanley.
+          Now I bring that rigour to a harder question — how the body learns pain,
+          and what data can reveal about it.
+        </p>
+        <p class="reveal d2" style="margin-top:24px;font-size:15.5px;line-height:1.65;max-width:48ch;">
+          I'm seeking a PhD in cognitive neuroscience, and I'm open to data science and research
+          roles in the meantime — places where computation, statistics and curiosity about the brain
+          can do real work together.
+        </p>
+        <a href="#contact" class="link-arrow reveal d2" style="margin-top:24px;color:var(--ink);border-color:var(--accent)">Work with me <span class="a">→</span></a>
+      </div>
+      <div class="approach-img reveal d1">
+        <div class="moodframe">
+          <!-- Replace with: <img src="your-lab-photo.jpg" alt="Lab mood"> -->
+          <div class="ph" style="height:100%"><span class="ph-lbl">Lab / mood photo</span></div>
+        </div>
+        <p class="approach-cap">✦ A research or candid photo works well here.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Experience</div>
+        <h2 class="sec-title reveal d1">Where I've <em>built</em>.</h2>
+      </div>
+      <div class="sec-num reveal">03 / Industry</div>
+    </div>
+    <div class="exp-list">
+      <div class="exp-row reveal">
+        <span class="yr">2024 — now</span>
+        <h4>Technology Analyst</h4>
+        <div><span class="co">Morgan Stanley</span><div class="desc" style="margin-top:8px">Building low-latency trading solutions — performance-critical systems where milliseconds and correctness both matter.</div></div>
+        <span class="arr">↗</span>
+      </div>
+      <div class="exp-row reveal">
+        <span class="yr">Jan–Jul 2024</span>
+        <h4>Spring Tech Analyst Intern</h4>
+        <div><span class="co">Morgan Stanley</span><div class="desc" style="margin-top:8px">Client Connectivity Service within the Algo department — connectivity and data flow for algorithmic trading.</div></div>
+        <span class="arr">↗</span>
+      </div>
+      <div class="exp-row reveal">
+        <span class="yr">Jun–Jul 2023</span>
+        <h4>SDK Flutter Intern</h4>
+        <div><span class="co">RudderStack</span><div class="desc" style="margin-top:8px">Shipped a Data Residency feature and built production app components for the customer-data SDK.</div></div>
+        <span class="arr">↗</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="sec projects" id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Selected projects</div>
+        <h2 class="sec-title reveal d1">Things I've <em>shipped</em>.</h2>
+      </div>
+      <div class="sec-num reveal">04 / Build log</div>
+    </div>
+    <div class="proj-grid">
+      <article class="proj reveal d1">
+        <div class="proj-media">
+          <!-- Replace with: <img src="warranty-nft.jpg" alt="Warranty NFT"> -->
+          <div class="ph dark" style="height:100%"><span class="ph-lbl">Warranty NFT</span></div>
+          <span class="proj-tag">Web3 · 2022</span>
+        </div>
+        <div class="proj-body">
+          <h3>Warranty NFT</h3>
+          <p>Paper warranties are easy to forge. This project tokenizes physical warranties as NFTs — tamper-proof, verifiable ownership that can't be falsified.</p>
+          <div class="proj-stack"><span>Solidity</span><span>React.js</span><span>Node.js</span><span>Dart</span><span>Web3</span></div>
+          <div class="proj-foot"><span class="yr">07 — 08 / 2022</span><a class="link-arrow" href="#" target="_blank" rel="noopener" style="color:var(--paper)">Repo <span class="a">→</span></a></div>
+        </div>
+      </article>
+
+      <article class="proj reveal d2">
+        <div class="proj-media">
+          <!-- Replace with: <img src="citisafe.jpg" alt="CitiSafe"> -->
+          <div class="ph dark" style="height:100%"><span class="ph-lbl">CitiSafe</span></div>
+          <span class="proj-tag">Safety · 2021</span>
+        </div>
+        <div class="proj-body">
+          <h3>CitiSafe</h3>
+          <p>A crowdsourcing app where people flag and rate safe zones, so others can find safety when in danger. Includes SMS help messages to loved ones via Twilio.</p>
+          <div class="proj-stack"><span>Flutter</span><span>Firebase</span><span>Twilio</span></div>
+          <div class="proj-foot"><span class="yr">09 — 10 / 2021</span><a class="link-arrow" href="#" target="_blank" rel="noopener" style="color:var(--paper)">Repo <span class="a">→</span></a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="sec" id="skills">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Toolkit</div>
+        <h2 class="sec-title reveal d1">What I <em>work</em> with.</h2>
+      </div>
+      <div class="sec-num reveal">05 / Skills</div>
+    </div>
+    <div class="skills-grid">
+      <div class="skillcat reveal">
+        <h4><span class="star">✦</span> Problem solving &amp; data</h4>
+        <div class="chips"><span class="chip">Python</span><span class="chip">C++</span><span class="chip">C</span><span class="chip">DSA</span><span class="chip">Machine Vision</span><span class="chip">Soft Computing</span></div>
+      </div>
+      <div class="skillcat reveal d1">
+        <h4><span class="star">✦</span> Web &amp; frameworks</h4>
+        <div class="chips"><span class="chip">React.js</span><span class="chip">Node.js</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span><span class="chip">HTML / CSS</span></div>
+      </div>
+      <div class="skillcat reveal d2">
+        <h4><span class="star">✦</span> App &amp; systems</h4>
+        <div class="chips"><span class="chip">Flutter</span><span class="chip">Firebase</span><span class="chip">DBMS</span><span class="chip">Computer Networks</span><span class="chip">OOP</span></div>
+      </div>
+      <div class="skillcat reveal d3">
+        <h4><span class="star">✦</span> Foundations</h4>
+        <div class="chips"><span class="chip">Software Engineering</span><span class="chip">Statistics</span><span class="chip">Research methods</span><span class="chip">Experimental design</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="sec edu" id="education">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Education</div>
+        <h2 class="sec-title reveal d1">Where I <em>learned</em>.</h2>
+      </div>
+      <div class="sec-num reveal">06 / Academics</div>
+    </div>
+    <div class="edu-list">
+      <div class="edu-row reveal">
+        <div><h4>B.Tech, Computer Science &amp; Engineering</h4><span class="school">National Institute of Technology, Meghalaya</span></div>
+        <span class="yr">2020 — 2024</span>
+        <span class="grade">9.63</span>
+      </div>
+      <div class="edu-row reveal">
+        <div><h4>Higher Secondary Education</h4><span class="school">Army Public School, Shillong</span></div>
+        <span class="yr">2017 — 2019</span>
+        <span class="grade">91%</span>
+      </div>
+      <div class="edu-row reveal">
+        <div><h4>Secondary Education</h4><span class="school">Meghalaya Police Public School</span></div>
+        <span class="yr">2006 — 2017</span>
+        <span class="grade">93.2%</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section class="sec" id="achievements">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Honours</div>
+        <h2 class="sec-title reveal d1">Awards &amp; <em>scholarships</em>.</h2>
+      </div>
+      <div class="sec-num reveal">07 / Recognition</div>
+    </div>
+    <div class="ach-grid">
+      <div class="ach reveal"><span class="yr">2022</span><h4>APAC Generation Google Scholarship</h4><p>Selected scholar</p></div>
+      <div class="ach reveal"><span class="yr">2023</span><h4>Grace Hopper Celebration Student Scholar</h4><p>GHC scholar</p></div>
+      <div class="ach reveal"><span class="yr">2023</span><h4>HPAIR · Harvard WECode Conference Scholar</h4><p>Harvard</p></div>
+      <div class="ach reveal"><span class="yr">2023</span><h4>McKinsey NGWL Asia</h4><p>Next Generation Women Leaders</p></div>
+      <div class="ach reveal"><span class="yr">2022</span><h4>Flipkart Runway — Top 151</h4><p>of 10k+ applicants</p></div>
+      <div class="ach reveal"><span class="yr">2022</span><h4>Microsoft Intern Engage — Mentee</h4><p>Selected mentee</p></div>
+      <div class="ach reveal"><span class="yr">—</span><h4>SnackDown — Top 10 female coders</h4><p>Global rank 579</p></div>
+      <div class="ach reveal"><span class="yr">—</span><h4>GE Digital Code-A-Thon — Top 30</h4><p>Finalist</p></div>
+      <div class="ach reveal"><span class="yr">'20–'22</span><h4>Batch Topper · 10 CGPA semesters</h4><p>1st, 3rd &amp; 7th semesters</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEADERSHIP ============ -->
+<section class="sec lead" id="leadership">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal">Positions of responsibility</div>
+        <h2 class="sec-title reveal d1">Leading &amp; <em>organising</em>.</h2>
+      </div>
+      <div class="sec-num reveal">08 / Leadership</div>
+    </div>
+    <div class="lead-grid">
+      <div class="lead-card reveal">
+        <span class="no">01</span>
+        <div><h4>Convener / Secretary</h4><span class="org">Coding Club, NIT Meghalaya</span><p>Organised and supervised events, meetings and competitive-coding contests.</p><span class="yr">2023 — present</span></div>
+      </div>
+      <div class="lead-card reveal d1">
+        <span class="no">02</span>
+        <div><h4>Coordinator</h4><span class="org">Training &amp; Placement Cell, NIT Meghalaya</span><p>Organise and manage placement and internship drives for the institute.</p><span class="yr">2023 — present</span></div>
+      </div>
+      <div class="lead-card reveal d2">
+        <span class="no">03</span>
+        <div><h4>Coordinator</h4><span class="org">Coding Club, NIT Meghalaya</span><p>Selected as Coding Club Coordinator out of 150 students.</p><span class="yr">2021 — 2023</span></div>
+      </div>
+      <div class="lead-card reveal d3">
+        <span class="no">04</span>
+        <div><h4>Head Girl</h4><span class="org">Army Public School, Shillong</span><p>Guided and coordinated student teams across the school.</p><span class="yr">2018 — 2019</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow reveal">Let's talk</div>
+    <h2 class="contact-h reveal d1">Building something<br>at the edge of<br>mind &amp; machine?</h2>
+    <a class="contact-mail reveal d2" href="mailto:divyasree1947dev@gmail.com">divyasree1947dev@gmail.com <span>↗</span></a>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="row reveal"><div class="k">Phone</div><div class="v">+91 97746 56225</div></div>
+        <div class="row reveal d1"><div class="k">Based in</div><div class="v">Shillong, India</div></div>
+        <div class="row reveal d2"><div class="k">Open to</div><div class="v">PhD · Data Science · Research roles</div></div>
+      </div>
+      <div class="reveal d1">
+        <div class="k mono" style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--lavender-2);margin-bottom:14px">Find me</div>
+        <div class="contact-socials">
+          <a class="soc" href="#" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM.5 8h4v12h-4zM8 8h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4 0 4.75 2.6 4.75 6V20h-4v-5.3c0-1.26-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V20H8z"></path></svg>
+          </a>
+          <a class="soc" href="#" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.34 1.12 2.91.86.09-.66.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"></path></svg>
+          </a>
+          <a class="soc" href="mailto:divyasree1947dev@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer-in">
+    <span>© 2026 Divyasree Dev — Data Science × Cognitive Neuroscience</span>
+    <a href="#top" class="to-top">Back to top <span>↑</span></a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ── Hamburger menu ── */
+  const ham = document.getElementById('nav-hamburger');
+  const links = document.getElementById('nav-links');
+  const close = document.getElementById('nav-close');
+  if (ham && links) {
+    ham.addEventListener('click', () => links.classList.toggle('open'));
+    close && close.addEventListener('click', () => links.classList.remove('open'));
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+  }
+
+  /* ── Nav scroll state ── */
+  const nav = document.getElementById('nav');
+  const hero = document.getElementById('top');
+  function updateNav() {
+    const scrolled = window.scrollY > 40;
+    nav.classList.toggle('scrolled', scrolled);
+    if (hero) {
+      const heroBottom = hero.getBoundingClientRect().bottom;
+      nav.classList.toggle('on-dark', heroBottom > 0 && !scrolled);
+    }
+  }
+  window.addEventListener('scroll', updateNav, { passive: true });
+  updateNav();
+
+  /* ── Custom cursor ── */
+  if (window.matchMedia('(pointer: fine)').matches) {
+    const dot = document.querySelector('.cursor-dot');
+    const ring = document.querySelector('.cursor-ring');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+    document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+    if (dot) document.addEventListener('mousemove', e => {
+      dot.style.transform = `translate(${e.clientX}px,${e.clientY}px) translate(-50%,-50%)`;
+    });
+    function animRing() {
+      rx += (mx - rx) * 0.12;
+      ry += (my - ry) * 0.12;
+      if (ring) ring.style.transform = `translate(${rx}px,${ry}px) translate(-50%,-50%)`;
+      requestAnimationFrame(animRing);
+    }
+    animRing();
+    document.querySelectorAll('a, button, .chip, .proj, .hcard, .pillar, .ach, .soc').forEach(el => {
+      el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
+      el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
+    });
+    document.querySelectorAll('.proj').forEach(el => {
+      el.addEventListener('mouseenter', () => { document.body.classList.add('cursor-view'); document.body.classList.remove('cursor-hover'); });
+      el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-view'));
+    });
+    document.addEventListener('mousedown', () => document.body.classList.add('cursor-press'));
+    document.addEventListener('mouseup', () => document.body.classList.remove('cursor-press'));
+  }
+
+  /* ── Scroll reveal ── */
+  const reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    reveals.forEach(el => io.observe(el));
+  } else {
+    reveals.forEach(el => el.classList.add('in'));
+  }
+
+  /* ── Animated counters ── */
+  function animateCount(el) {
+    const target = parseFloat(el.dataset.count);
+    const dec = parseInt(el.dataset.dec || 0);
+    const suffix = el.dataset.suffix || '';
+    const dur = 1400;
+    const start = performance.now();
+    function step(now) {
+      const t = Math.min((now - start) / dur, 1);
+      const ease = 1 - Math.pow(1 - t, 3);
+      el.textContent = (target * ease).toFixed(dec) + suffix;
+      if (t < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  const countEls = document.querySelectorAll('[data-count]');
+  const countIO = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { animateCount(e.target); countIO.unobserve(e.target); } });
+  }, { threshold: 0.5 });
+  countEls.forEach(el => countIO.observe(el));
+
+  /* ── Cursor light toggle for dark sections ── */
+  const darkSections = document.querySelectorAll('.hero, .projects, .contact, .footer');
+  const darkIO = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) document.body.classList.add('cursor-light');
+    });
+    const anyDark = [...darkSections].some(s => {
+      const r = s.getBoundingClientRect();
+      return r.top < window.innerHeight / 2 && r.bottom > window.innerHeight / 2;
+    });
+    document.body.classList.toggle('cursor-light', anyDark);
+  }, { threshold: 0.01 });
+  darkSections.forEach(s => darkIO.observe(s));
+
+})();
+</script>
+</body>
+</html>
